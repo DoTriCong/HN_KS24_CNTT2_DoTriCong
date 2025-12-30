@@ -53,3 +53,6 @@ SELECT student_name ,
 FROM students;
 DELETE FROM course 
 WHERE course_id = 101;
+-- Không xóa được vì course_id đang được bảng enrollment tham chiếu bằng khóa ngoại (FOREIGN KEY).
+-- Khi một bản ghi trong bảng course đã có sinh viên đăng ký học,
+-- hệ quản trị CSDL sẽ không cho phép xóa để đảm bảo toàn vẹn dữ liệu (tránh dữ liệu mồ côi).
